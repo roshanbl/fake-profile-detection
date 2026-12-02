@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+:root {
+  --desk-center: #1e1712;
+  --desk-edge: #0c0907;
+  --manila-flap: #a98f60;
+  --manila-body: #bfa473;
+  --ivory: #f5eedb;
+  --ivory-edge: #e5d8b8;
+  --ink: #1b1815;
+  --ink-muted: #665c4c;
+  --console-bg: #152b25;
+  --console-border: #2a4940;
+}
+
+body {
+  background: radial-gradient(circle at 45% 45%, var(--desk-center) 0%, var(--desk-edge) 88%);
+  color: var(--ink);
+  font-family: "Courier Prime", "IBM Plex Mono", monospace;
+  min-height: 100vh;
+}
+
+.font-typewriter {
+  font-family: "Courier Prime", "IBM Plex Mono", monospace;
+}
+
+.font-stamp {
+  font-family: "Special Elite", "Courier Prime", monospace;
+}
+
+.manila-flap {
+  background: linear-gradient(90deg, #9b8153 0%, #b39868 85%, #8d7448 100%);
+  box-shadow: inset -8px 0 18px rgba(0, 0, 0, 0.25);
+}
+
+.manila-folder {
+  background: linear-gradient(135deg, #c6ab7a 0%, #b59967 100%);
+  border: 1px solid #7d6741;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
+}
+
+.ivory-doc {
+  background: radial-gradient(circle at 50% 35%, #f8f2e2 0%, #efe4c8 100%);
+  border: 1px solid #c7b690;
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.2),
+    6px 8px 18px rgba(0, 0, 0, 0.32);
+}
+
+.mil-console {
+  background: linear-gradient(180deg, #172e28 0%, #11231e 100%);
+  color: #cbe3da;
+  border: 1px solid var(--console-border);
+  box-shadow:
+    0 18px 36px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.console-big-btn {
+  background: radial-gradient(circle at 38% 32%, #9a3930 0%, #6f2620 68%, #4c1915 100%);
+  border: 6px solid #23201e;
+  box-shadow:
+    0 8px 18px rgba(0, 0, 0, 0.65),
+    inset 0 2px 4px rgba(255, 255, 255, 0.2);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.console-big-btn:hover {
+  transform: scale(1.03);
+}
+
+.console-big-btn:active {
+  transform: scale(0.97);
+}
+
+.redact-bar {
+  display: inline-block;
+  background: #141210;
+  color: #141210;
+  padding: 0 8px;
+  border-radius: 2px;
+  user-select: none;
+  transition: color 0.15s ease;
+}
+
+.redact-bar:hover {
+  color: #f5eedb;
+}
+
+.archive-btn {
+  border: 1px solid #1b1815;
+  background: #f5eedb;
+  color: #1b1815;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.archive-btn:hover:not(:disabled) {
+  background: #1b1815;
+  color: #f5eedb;
+}
+
+.archive-btn-primary {
+  border: 1px solid #1b1815;
+  background: #172e28;
+  color: #cbe3da;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.archive-btn-primary:hover:not(:disabled) {
+  background: #23463d;
+}
+
+.archive-input {
+  border: 1px solid #8c7349;
+  background: #fbf7ec;
+  color: #1b1815;
+  padding: 0.4rem 0.65rem;
+  outline: none;
+}
+
+.archive-input:focus {
+  border-color: #172e28;
+}

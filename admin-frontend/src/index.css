@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+body {
+  background: radial-gradient(circle at 45% 45%, #1e1712 0%, #0c0907 88%);
+  color: #1b1815;
+  font-family: "Courier Prime", "IBM Plex Mono", monospace;
+}
+
+.ivory-doc {
+  background: radial-gradient(circle at 50% 35%, #f8f2e2 0%, #efe4c8 100%);
+  border: 1px solid #c7b690;
+  box-shadow: 4px 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.mil-console {
+  background: linear-gradient(180deg, #172e28 0%, #11231e 100%);
+  color: #cbe3da;
+  border: 1px solid #2a4940;
+}
+
+.archive-btn {
+  border: 1px solid #1b1815;
+  background: #f5eedb;
+  color: #1b1815;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.archive-btn:hover {
+  background: #1b1815;
+  color: #f5eedb;
+}
+
+.archive-btn-primary {
+  border: 1px solid #1b1815;
+  background: #172e28;
+  color: #cbe3da;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.archive-input {
+  border: 1px solid #8c7349;
+  background: #fbf7ec;
+  color: #1b1815;
+  padding: 0.35rem 0.6rem;
+  outline: none;
+}
